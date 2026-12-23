@@ -21,6 +21,7 @@ Thumbs.db
 .idea/
 .vscode/
 *.iml
+.Trash*
 
 # Build artifacts
 /dist/
