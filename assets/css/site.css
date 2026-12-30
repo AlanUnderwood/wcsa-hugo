@@ -1013,3 +1013,34 @@ a {
     transition-duration: 0.01ms !important;
   }
 }
+
+.blog-card {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+.blog-card .card-content {
+  flex-grow: 1;
+}
+
+.blog-card-date {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.blog-card .title a {
+  color: var(--ink);
+}
+
+.blog-card .title a:hover,
+.blog-card .card-footer-item:hover {
+  color: var(--ocean);
+}
+
+.blog-card .card-footer-item {
+  color: var(--ocean);
+  font-weight: 650;
+}

@@ -1,0 +1,32 @@
+{{ define "main" }}
+  <section class="page-hero">
+    <div class="container is-max-widescreen">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+    </div>
+  </section>
+  <section class="section page-body">
+    <div class="container is-max-widescreen">
+      {{ with .Content }}
+        <div class="content page-content">{{ . }}</div>
+      {{ end }}
+      <div class="columns is-multiline is-variable is-4 blog-grid">
+        {{ range .RegularPages.ByDate.Reverse }}
+          <div class="column is-one-third-desktop is-half-tablet">
+            <article class="card blog-card">
+              <div class="card-content">
+                <p class="blog-card-date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+                <h2 class="title is-5"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+                <div class="content">{{ .Summary | plainify | truncate 200 }}</div>
+              </div>
+              <footer class="card-footer">
+                <a class="card-footer-item" href="{{ .RelPermalink }}">Read post</a>
+              </footer>
+            </article>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}

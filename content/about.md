@@ -14,4 +14,4 @@ As more clubs joined and facilities developed, the programme grew. The introduct
 
 Our aim is to promote and encourage aquatic sports across Worcestershire and to provide appropriate opportunities for competition. The association supports swimming, masters swimming, diving, water polo and synchronised swimming.
 
-WCSA continues its work through the commitment of volunteers, clubs, officials and athletes. Find out more about our [disciplines](/#disciplines), [county championships](/competitions/swimming-championships-2027/) and [club funding](/funding/).
+WCSA continues its work through the commitment of volunteers, clubs, officials and athletes. Find out more about our [disciplines](/about/#disciplines), [county championships](/competitions/swimming-championships-2027/) and [club funding](/governance/funding/).

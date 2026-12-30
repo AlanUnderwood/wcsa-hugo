@@ -13,7 +13,7 @@
       {{ end }}
       <div class="content page-content">
         {{ $pages := .RegularPages.ByDate }}
-        {{ if eq .RelPermalink "/competitions/archive/" }}
+        {{ if or (eq .RelPermalink "/competitions/archive/") (eq .RelPermalink "/blog/") }}
           {{ $pages = $pages.Reverse }}
         {{ end }}
         {{ range $pages }}

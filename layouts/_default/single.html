@@ -11,7 +11,14 @@
       <div class="content page-content">
         {{ .Content }}
       </div>
-      <a class="back-link" href="{{ "/" | relURL }}"><span aria-hidden="true">←</span> Back to WCSA home</a>
+      {{ if eq .File.ContentBaseName "about" }}
+        {{ partial "disciplines.html" . }}
+      {{ end }}
+      {{ if eq .Section "blog" }}
+        <a class="back-link" href="{{ "/blog/" | relURL }}"><span aria-hidden="true">←</span> Back to Blog</a>
+      {{ else }}
+        <a class="back-link" href="{{ "/" | relURL }}"><span aria-hidden="true">←</span> Back to WCSA home</a>
+      {{ end }}
     </div>
   </section>
 {{ end }}
