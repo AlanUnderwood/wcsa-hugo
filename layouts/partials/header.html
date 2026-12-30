@@ -1,0 +1,25 @@
+<header class="site-header">
+  <nav class="navbar container is-max-widescreen" aria-label="Main navigation">
+    <div class="navbar-brand">
+      <a class="navbar-item brand-lockup" href="{{ "/" | relURL }}" aria-label="Worcester County Swimming Association home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-name">Worcester County<span>Swimming Association</span></span>
+      </a>
+      <button class="navbar-burger" type="button" aria-label="Toggle navigation" aria-expanded="false" data-target="primary-navigation">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+    <div id="primary-navigation" class="navbar-menu">
+      <div class="navbar-end">
+        {{ range site.Menus.main }}
+          <a class="navbar-item{{ if and (not $.IsHome) (eq $.RelPermalink .URL) }} is-current{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a>
+        {{ end }}
+        <div class="navbar-item">
+          <a class="button is-primary nav-contact" href="mailto:admin@worcestercountyswim.org">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>

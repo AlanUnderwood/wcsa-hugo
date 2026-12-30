@@ -1,0 +1,17 @@
+{{ define "main" }}
+  <section class="page-hero">
+    <div class="container is-max-widescreen">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+    </div>
+  </section>
+  <section class="section page-body">
+    <div class="container is-max-widescreen">
+      <div class="content page-content">
+        {{ .Content }}
+      </div>
+      <a class="back-link" href="{{ "/" | relURL }}"><span aria-hidden="true">←</span> Back to WCSA home</a>
+    </div>
+  </section>
+{{ end }}

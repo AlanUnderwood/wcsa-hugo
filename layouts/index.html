@@ -1,0 +1,146 @@
+{{ define "main" }}
+  <section class="home-hero">
+    <div class="container is-max-widescreen">
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Worcestershire · Est. 1925</p>
+          <h1>A county for every kind of <span>aquatic sport.</span></h1>
+          <p class="hero-intro">Worcester County Swimming Association brings clubs and aquatic sports together across Worcestershire — in competition, in the water and beyond.</p>
+          <div class="hero-actions">
+            <a class="button is-primary is-medium" href="{{ "/competitions/swimming-championships-2027/" | relURL }}">2027 championships <span aria-hidden="true">↗</span></a>
+            <a class="text-link hero-secondary" href="#disciplines">Explore our disciplines <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="hero-dot"></span>Swimming · Masters · Diving · Water polo · Synchronised swimming</div>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="{{ "/images/county-pool.jpg" | relURL }}" alt="Swimmer at the edge of a competition pool at Central Baths">
+          <div class="image-caption"><span class="caption-icon" aria-hidden="true">↗</span><span>Making waves across the county</span></div>
+          <div class="image-stamp" aria-label="Worcester County Swimming Association, established 1925"><span>WORCESTER<br>COUNTY</span><strong>1925</strong><span>SWIMMING<br>ASSOCIATION</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bottom-rule" aria-hidden="true"></div>
+  </section>
+
+  <section id="disciplines" class="section disciplines-section">
+    <div class="container is-max-widescreen">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span>Find your water</p>
+          <h2>One county. <span>Five disciplines.</span></h2>
+        </div>
+        <p>From first lengths to county competition, discover the aquatic sports supported by WCSA.</p>
+      </div>
+      <div class="columns is-multiline is-variable is-4 discipline-grid">
+        <div class="column is-one-fifth-desktop is-half-tablet">
+          <a class="discipline-card" href="{{ "/swimming/" | relURL }}">
+            <span class="discipline-number">01 / COMPETE</span>
+            <span class="discipline-icon icon-lanes" aria-hidden="true"><i></i><i></i><i></i></span>
+            <h3>Swimming</h3>
+            <p>County championships, development meets and more.</p>
+            <span class="card-link">Explore swimming <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="column is-one-fifth-desktop is-half-tablet">
+          <a class="discipline-card" href="{{ "/masters/" | relURL }}">
+            <span class="discipline-number">02 / KEEP MOVING</span>
+            <span class="discipline-icon icon-masters" aria-hidden="true"><span>25+</span></span>
+            <h3>Masters</h3>
+            <p>Club swimming, county events and the Inter-County competition.</p>
+            <span class="card-link">Explore Masters <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="column is-one-fifth-desktop is-half-tablet">
+          <a class="discipline-card" href="{{ "/water-polo/" | relURL }}">
+            <span class="discipline-number">03 / PLAY</span>
+            <span class="discipline-icon icon-polo" aria-hidden="true"><span></span></span>
+            <h3>Water polo</h3>
+            <p>Discover how the county supports the sport across the area.</p>
+            <span class="card-link">Explore water polo <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="column is-one-fifth-desktop is-half-tablet">
+          <a class="discipline-card" href="{{ "/diving/" | relURL }}">
+            <span class="discipline-number">04 / TAKE THE LEAP</span>
+            <span class="discipline-icon icon-diving" aria-hidden="true"><span></span></span>
+            <h3>Diving</h3>
+            <p>Find out about diving in Worcester County.</p>
+            <span class="card-link">Explore diving <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+        <div class="column is-one-fifth-desktop is-half-tablet">
+          <a class="discipline-card" href="{{ "/synchronised-swimming/" | relURL }}">
+            <span class="discipline-number">05 / MOVE TOGETHER</span>
+            <span class="discipline-icon icon-synchro" aria-hidden="true"><span></span><span></span></span>
+            <h3>Synchronised swimming</h3>
+            <p>Discover synchronised swimming in the county.</p>
+            <span class="card-link">Explore synchronised <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section championships-section">
+    <div class="container is-max-widescreen">
+      <div class="columns is-variable is-8 is-vcentered">
+        <div class="column is-5">
+          <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>On the county calendar</p>
+          <h2>County Championships <span>2027</span></h2>
+          <p class="championships-intro">Three weekends of racing in Worcester and Sandwell. Entry information and the event schedule are now available.</p>
+          <a class="button is-light is-medium" href="{{ "/competitions/swimming-championships-2027/" | relURL }}">Event information <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="column">
+          <div class="event-list">
+            <a class="event-row" href="{{ "/competitions/swimming-championships-2027/" | relURL }}">
+              <span class="event-date"><strong>16–17</strong><span>JANUARY</span></span>
+              <span class="event-detail"><strong>Long distance + 100m IM</strong><span>Perdiswell, Worcester · Short course</span></span>
+              <span class="event-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="event-row" href="{{ "/competitions/swimming-championships-2027/" | relURL }}">
+              <span class="event-date"><strong>23–24</strong><span>JANUARY</span></span>
+              <span class="event-detail"><strong>County Championships</strong><span>Sandwell · Long course</span></span>
+              <span class="event-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="event-row" href="{{ "/competitions/swimming-championships-2027/" | relURL }}">
+              <span class="event-date"><strong>06–07</strong><span>FEBRUARY</span></span>
+              <span class="event-detail"><strong>County Championships</strong><span>Sandwell · Long course</span></span>
+              <span class="event-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <p class="event-year">All dates are in 2027. See the official event page for details.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section association-section">
+    <div class="container is-max-widescreen">
+      <div class="columns is-variable is-8">
+        <div class="column is-5 association-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Stronger together</p>
+          <h2>Built on a century of <span>county spirit.</span></h2>
+          <p>Formed in 1925, Worcester County Swimming Association has a long history of bringing clubs together through aquatic sport and competition.</p>
+          <a class="text-link" href="{{ "/about/" | relURL }}">Get to know WCSA <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="column">
+          <div class="resource-panel">
+            <div class="resource-heading">
+              <div>
+                <p class="eyebrow">Here for your club</p>
+                <h3>Useful county resources</h3>
+              </div>
+              <span aria-hidden="true" class="resource-spark">✳</span>
+            </div>
+            <div class="resource-links">
+              <a href="{{ "/records/" | relURL }}"><span><strong>County records</strong><small>Records and best performances</small></span><span aria-hidden="true">↗</span></a>
+              <a href="{{ "/officials/" | relURL }}"><span><strong>Officials</strong><small>Training and county meets</small></span><span aria-hidden="true">↗</span></a>
+              <a href="{{ "/welfare/" | relURL }}"><span><strong>Welfare</strong><small>Safeguarding and support</small></span><span aria-hidden="true">↗</span></a>
+              <a href="{{ "/funding/" | relURL }}"><span><strong>Club funding</strong><small>Support for eligible courses</small></span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}

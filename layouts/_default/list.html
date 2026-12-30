@@ -1,0 +1,25 @@
+{{ define "main" }}
+  <section class="page-hero">
+    <div class="container is-max-widescreen">
+      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+    </div>
+  </section>
+  <section class="section page-body">
+    <div class="container is-max-widescreen">
+      {{ with .Content }}
+        <div class="content page-content">{{ . }}</div>
+      {{ end }}
+      <div class="content page-content">
+        {{ $pages := .RegularPages.ByDate }}
+        {{ if eq .RelPermalink "/competitions/archive/" }}
+          {{ $pages = $pages.Reverse }}
+        {{ end }}
+        {{ range $pages }}
+          <p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time> — <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
+        {{ end }}
+      </div>
+    </div>
+  </section>
+{{ end }}
