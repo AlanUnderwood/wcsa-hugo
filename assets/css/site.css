@@ -848,6 +848,14 @@ a {
   margin-top: auto;
 }
 
+.pdf-embed {
+  display: block;
+  width: 100%;
+  height: 70vh;
+  min-height: 32rem;
+  border: 1px solid var(--line);
+}
+
 .page-content h2 {
   margin-top: 2.2rem;
   color: var(--ink);
