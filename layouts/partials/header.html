@@ -1,10 +1,16 @@
-<header class="site-header">
-  <nav class="navbar container is-max-widescreen" aria-label="Main navigation">
+<header>
+  <nav class="navbar" aria-label="Main navigation">
     <div class="navbar-brand">
-      <a class="navbar-item brand-lockup" href="{{ "/" | relURL }}" aria-label="Worcester County Swimming Association home">
-        <span class="brand-mark" aria-hidden="true">W</span>
-        <span class="brand-name">Worcester County<span>Swimming Association</span></span>
+      <a class="navbar-item" href="{{ "/" | relURL }}" aria-label="Worcester County Swimming Association home">
+        <strong>WCSA</strong>
       </a>
+      <div class="navbar-item">
+        <button id="theme-toggle" class="button is-light" type="button" aria-label="Switch to dark theme" title="Switch theme">
+          <span class="icon" aria-hidden="true">
+            <i id="theme-toggle-icon" class="fa-solid fa-moon"></i>
+          </span>
+        </button>
+      </div>
       <button class="navbar-burger" type="button" aria-label="Toggle navigation" aria-expanded="false" data-target="primary-navigation">
         <span aria-hidden="true"></span>
         <span aria-hidden="true"></span>
@@ -18,7 +24,7 @@
           <a class="navbar-item{{ if and (not $.IsHome) (eq $.RelPermalink .URL) }} is-current{{ end }}" href="{{ .URL | relURL }}">{{ .Name }}</a>
         {{ end }}
         <div class="navbar-item">
-          <a class="button is-primary nav-contact" href="mailto:admin@worcestercountyswim.org">Get in touch</a>
+          <a class="button is-primary" href="mailto:admin@worcestercountyswim.org">Get in touch</a>
         </div>
       </div>
     </div>

@@ -1,22 +1,23 @@
 {{ define "main" }}
-  <section class="page-hero">
-    <div class="container is-max-widescreen">
-      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
-      <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+  <section class="hero is-medium">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title">{{ .Title }}</h1>
+        {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+      </div>
     </div>
   </section>
-  <section class="section page-body">
-    <div class="container is-max-widescreen">
+  <section class="section">
+    <div class="container">
       {{ with .Content }}
-        <div class="content page-content">{{ . }}</div>
+        <div class="content">{{ . }}</div>
       {{ end }}
-      <div class="columns is-multiline is-variable is-4 blog-grid">
+      <div class="columns is-multiline">
         {{ range .RegularPages.ByDate.Reverse }}
           <div class="column is-one-third-desktop is-half-tablet">
-            <article class="card blog-card">
+            <article class="card">
               <div class="card-content">
-                <p class="blog-card-date"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+                <p class="is-size-7"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
                 <h2 class="title is-5"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
                 <div class="content">{{ .Summary | plainify | truncate 200 }}</div>
               </div>

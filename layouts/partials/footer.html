@@ -1,27 +1,29 @@
-<footer class="site-footer">
-  <div class="container is-max-widescreen">
-    <div class="columns is-variable is-7">
+<footer class="footer">
+  <div class="container">
+    <div class="columns">
       <div class="column is-5">
-        <a class="footer-brand" href="{{ "/" | relURL }}">WCSA<span>Worcester County Swimming Association</span></a>
-        <p class="footer-summary">Supporting aquatic sport and affiliated clubs across Worcestershire.</p>
+        <a href="{{ "/" | relURL }}"><strong>WCSA</strong></a>
+        <p>Supporting aquatic sport and affiliated clubs across Worcestershire.</p>
       </div>
       <div class="column">
-        <p class="footer-heading">Explore</p>
+        <p><strong>Explore</strong></p>
         <a href="{{ "/about/#disciplines" | relURL }}">Our disciplines</a>
+        <br>
         <a href="{{ "/competitions/" | relURL }}">Competitions</a>
+        <br>
         <a href="{{ "/blog/" | relURL }}">Blog</a>
+        <br>
         <a href="{{ "/about/" | relURL }}">About WCSA</a>
       </div>
       <div class="column">
-        <p class="footer-heading">Contact</p>
+        <p><strong>Contact</strong></p>
         <a href="mailto:events@worcestercountyswim.org">Competition enquiries</a>
+        <br>
         <a href="mailto:secretary@worcestercountyswim.org">County enquiries</a>
+        <br>
         <a href="mailto:admin@worcestercountyswim.org">General enquiries</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© {{ now.Year }} Worcester County Swimming Association</span>
-      <span>Worcestershire, England</span>
-    </div>
+    <p>© {{ now.Year }} Worcester County Swimming Association · Worcestershire, England</p>
   </div>
 </footer>

@@ -1,23 +1,24 @@
 {{ define "main" }}
-  <section class="page-hero">
-    <div class="container is-max-widescreen">
-      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
-      <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+  <section class="hero is-medium">
+    <div class="hero-body">
+      <div class="container">
+      <h1 class="title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+      </div>
     </div>
   </section>
-  <section class="section page-body">
-    <div class="container is-max-widescreen">
-      <div class="content page-content{{ with .Params.contentClass }} {{ . }}{{ end }}">
+  <section class="section">
+    <div class="container">
+      <div class="content{{ with .Params.contentClass }} {{ . }}{{ end }}">
         {{ .Content }}
       </div>
       {{ if eq .File.ContentBaseName "about" }}
         {{ partial "disciplines.html" . }}
       {{ end }}
       {{ if eq .Section "blog" }}
-        <a class="back-link" href="{{ "/blog/" | relURL }}"><span aria-hidden="true">←</span> Back to Blog</a>
+        <a class="button is-light mt-5" href="{{ "/blog/" | relURL }}">← Back to Blog</a>
       {{ else }}
-        <a class="back-link" href="{{ "/" | relURL }}"><span aria-hidden="true">←</span> Back to WCSA home</a>
+        <a class="button is-light mt-5" href="{{ "/" | relURL }}">← Back to WCSA home</a>
       {{ end }}
     </div>
   </section>

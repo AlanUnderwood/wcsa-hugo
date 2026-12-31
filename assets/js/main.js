@@ -7,3 +7,37 @@ document.querySelectorAll(".navbar-burger").forEach((burger) => {
     burger.setAttribute("aria-expanded", String(active));
   });
 });
+
+const themeToggle = document.getElementById("theme-toggle");
+
+const updateThemeToggle = () => {
+  if (!themeToggle) return;
+
+  const theme = document.documentElement.dataset.theme || "light";
+  const nextTheme = theme === "dark" ? "light" : "dark";
+  const icon = document.getElementById("theme-toggle-icon");
+
+  themeToggle.classList.toggle("is-light", theme !== "dark");
+  themeToggle.classList.toggle("is-dark", theme === "dark");
+  themeToggle.setAttribute("aria-label", `Switch to ${nextTheme} theme`);
+  themeToggle.title = `Switch to ${nextTheme} theme`;
+  if (icon) {
+    icon.classList.toggle("fa-sun", theme === "dark");
+    icon.classList.toggle("fa-moon", theme !== "dark");
+  }
+};
+
+updateThemeToggle();
+
+themeToggle?.addEventListener("click", () => {
+  const currentTheme = document.documentElement.dataset.theme || "light";
+  const nextTheme = currentTheme === "dark" ? "light" : "dark";
+
+  document.documentElement.dataset.theme = nextTheme;
+
+  try {
+    localStorage.setItem("theme", nextTheme);
+  } catch {}
+
+  updateThemeToggle();
+});

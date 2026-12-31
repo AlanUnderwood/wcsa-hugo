@@ -3,5 +3,5 @@
 {{- if not $pdf -}}
   {{- errorf "PDF resource %q not found in page bundle %s" $source .Page.File.Path -}}
 {{- else -}}
-<iframe class="pdf-embed" src="{{ $pdf.RelPermalink }}" title="{{ .Get "title" | default .Page.Title }}" loading="lazy"></iframe>
+<iframe src="{{ $pdf.RelPermalink }}" title="{{ .Get "title" | default .Page.Title }}" loading="lazy" width="100%" height="800"></iframe>
 {{- end -}}

@@ -1,17 +1,18 @@
 {{ define "main" }}
-  <section class="page-hero">
-    <div class="container is-max-widescreen">
-      <p class="eyebrow"><span class="eyebrow-line"></span>Worcester County Swimming Association</p>
-      <h1>{{ .Title }}</h1>
-      {{ with .Description }}<p class="page-intro">{{ . }}</p>{{ end }}
+  <section class="hero is-medium">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title">{{ .Title }}</h1>
+        {{ with .Description }}<p class="subtitle">{{ . }}</p>{{ end }}
+      </div>
     </div>
   </section>
-  <section class="section page-body">
-    <div class="container is-max-widescreen">
+  <section class="section">
+    <div class="container">
       {{ with .Content }}
-        <div class="content page-content">{{ . }}</div>
+        <div class="content">{{ . }}</div>
       {{ end }}
-      <div class="content page-content">
+      <div class="content">
         {{ $pages := .RegularPages.ByDate }}
         {{ if eq .Section "governance" }}
           {{ $pages = .RegularPagesRecursive.ByDate }}
