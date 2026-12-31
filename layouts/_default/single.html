@@ -8,7 +8,7 @@
   </section>
   <section class="section page-body">
     <div class="container is-max-widescreen">
-      <div class="content page-content">
+      <div class="content page-content{{ with .Params.contentClass }} {{ . }}{{ end }}">
         {{ .Content }}
       </div>
       {{ if eq .File.ContentBaseName "about" }}
