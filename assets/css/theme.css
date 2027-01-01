@@ -1,0 +1,125 @@
+:root {
+  color-scheme: light;
+  --wcsa-navy: #1a2b6d;
+  --wcsa-red: #d41317;
+  --wcsa-blue: #116dff;
+  --theme-background: #ffffff;
+  --theme-surface: #f4f6fb;
+  --theme-raised: #ffffff;
+  --theme-text: #26334f;
+  --theme-heading: var(--wcsa-navy);
+  --theme-muted: #56617a;
+  --theme-link: var(--wcsa-navy);
+  --theme-border: #d8dfef;
+  --theme-primary: var(--wcsa-navy);
+  --theme-primary-text: #ffffff;
+  --theme-accent: var(--wcsa-red);
+  --theme-accent-text: #ffffff;
+  --theme-link-button: var(--wcsa-blue);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-background: #101a3a;
+  --theme-surface: #172449;
+  --theme-raised: #1d2d59;
+  --theme-text: #edf1fa;
+  --theme-heading: #f7f8ff;
+  --theme-muted: #bdc8e0;
+  --theme-link: #a8c3ff;
+  --theme-border: #34456d;
+  --theme-primary: #263d86;
+  --theme-primary-text: #ffffff;
+  --theme-accent: #ff767a;
+  --theme-accent-text: #171a23;
+  --theme-link-button: #75a8ff;
+}
+
+body {
+  background-color: var(--theme-background);
+  color: var(--theme-text);
+}
+
+.navbar,
+.navbar-menu,
+.navbar-dropdown,
+.box,
+.card,
+.footer {
+  background-color: var(--theme-surface);
+  color: var(--theme-text);
+}
+
+.navbar-item,
+.navbar-link {
+  color: var(--theme-text);
+}
+
+.navbar-item:hover,
+.navbar-link:hover {
+  background-color: var(--theme-raised);
+  color: var(--theme-accent);
+}
+
+.title {
+  color: var(--theme-heading);
+}
+
+.subtitle,
+.help {
+  color: var(--theme-muted);
+}
+
+a:not(.button) {
+  color: var(--theme-link);
+}
+
+a:not(.button):hover {
+  color: var(--theme-accent);
+}
+
+.hero.is-primary {
+  background-color: var(--theme-primary);
+  color: var(--theme-primary-text);
+}
+
+.hero.is-primary .title,
+.hero.is-primary .subtitle,
+.hero.is-primary a:not(.button) {
+  color: var(--theme-primary-text);
+}
+
+.button.is-primary {
+  background-color: var(--theme-primary);
+  border-color: var(--theme-primary);
+  color: var(--theme-primary-text);
+}
+
+.button.is-light {
+  background-color: var(--theme-surface);
+  border-color: var(--theme-border);
+  color: var(--theme-heading);
+}
+
+.button.is-dark {
+  background-color: var(--wcsa-navy);
+  border-color: var(--wcsa-navy);
+  color: #ffffff;
+}
+
+.button.is-link {
+  background-color: var(--theme-link-button);
+  border-color: var(--theme-link-button);
+  color: #ffffff;
+}
+
+.button.is-primary:hover,
+.button.is-light:hover,
+.button.is-dark:hover,
+.button.is-link:hover {
+  filter: brightness(0.94);
+}
+
+hr {
+  background-color: var(--theme-border);
+}
