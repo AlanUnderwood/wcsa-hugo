@@ -120,6 +120,10 @@ a:not(.button):hover {
   filter: brightness(0.94);
 }
 
+#theme-toggle:hover #theme-toggle-icon {
+  color: var(--theme-accent);
+}
+
 hr {
   background-color: var(--theme-border);
 }

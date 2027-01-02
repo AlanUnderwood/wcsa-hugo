@@ -12,8 +12,9 @@
       {{ with .Content }}
         <div class="content">{{ . }}</div>
       {{ end }}
+      {{ $paginator := .Paginate (.RegularPages.ByDate.Reverse) 6 }}
       <div class="columns is-multiline">
-        {{ range .RegularPages.ByDate.Reverse }}
+        {{ range $paginator.Pages }}
           <div class="column is-one-third-desktop is-half-tablet">
             <article class="card">
               <div class="card-content">
@@ -28,6 +29,27 @@
           </div>
         {{ end }}
       </div>
+      {{ if gt $paginator.TotalPages 1 }}
+        <nav class="pagination is-centered" role="navigation" aria-label="pagination">
+          {{ if $paginator.HasPrev }}
+            <a class="pagination-previous" href="{{ $paginator.Prev.URL }}">Previous</a>
+          {{ else }}
+            <a class="pagination-previous" disabled>Previous</a>
+          {{ end }}
+          {{ if $paginator.HasNext }}
+            <a class="pagination-next" href="{{ $paginator.Next.URL }}">Next</a>
+          {{ else }}
+            <a class="pagination-next" disabled>Next</a>
+          {{ end }}
+          <ul class="pagination-list">
+            {{ range $paginator.Pagers }}
+              <li>
+                <a class="pagination-link{{ if eq .PageNumber $paginator.PageNumber }} is-current{{ end }}" href="{{ .URL }}" aria-label="Go to page {{ .PageNumber }}"{{ if eq .PageNumber $paginator.PageNumber }} aria-current="page"{{ end }}>{{ .PageNumber }}</a>
+              </li>
+            {{ end }}
+          </ul>
+        </nav>
+      {{ end }}
     </div>
   </section>
 {{ end }}
